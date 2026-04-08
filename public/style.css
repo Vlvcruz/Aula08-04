@@ -1,0 +1,74 @@
+:root {
+  --bg-color: #1a1a2e;
+  --accent-color: #e94560;
+  --text-color: #ffffff;
+  --orb-size: 200px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 1s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  z-index: 10;
+}
+
+.mood-selector {
+  margin: 2rem 0;
+}
+
+.mood-btn {
+  background: transparent;
+  border: 2px solid var(--text-color);
+  color: var(--text-color);
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 25px;
+  transition: all 0.3s ease;
+}
+
+.mood-btn:hover {
+  background: var(--text-color);
+  color: var(--bg-color);
+}
+
+#orb {
+  width: var(--orb-size);
+  height: var(--orb-size);
+  background: radial-gradient(circle, var(--accent-color), transparent);
+  border-radius: 50%;
+  margin: 50px auto;
+  filter: blur(20px);
+  animation: pulse 4s infinite ease-in-out;
+  transition: background 1s ease;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.2);
+    opacity: 1;
+  }
+}
+
+#mood-quote {
+  font-style: italic;
+  font-size: 1.2rem;
+  min-height: 1.5em;
+}

@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zen Mood Experience</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Como você está se sentindo?</h1>
+        <p>Escolha um estado e transforme o ambiente.</p>
+      </header>
+
+      <div class="mood-selector">
+        <button class="mood-btn" data-mood="calm">Calmo</button>
+        <button class="mood-btn" data-mood="energetic">Energético</button>
+        <button class="mood-btn" data-mood="focused">Focado</button>
+        <button class="mood-btn" data-mood="dreamy">Sonhador</button>
+      </div>
+
+      <main id="display-area">
+        <div id="orb"></div>
+        <p id="mood-quote">"O equilíbrio é a chave para tudo."</p>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
